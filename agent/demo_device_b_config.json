@@ -1,0 +1,11 @@
+{
+  "agent_id": "f1e3d582-a78e-4d9e-9e49-05e066fe9faa",
+  "auth_token": null,
+  "server_url": "http://localhost:8000",
+  "enrollment_token": null,
+  "heartbeat_interval": 30,
+  "telemetry_interval": 60,
+  "log_level": "INFO",
+  "reconnect_base_delay": 2,
+  "reconnect_max_delay": 120
+}

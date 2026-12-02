@@ -1,0 +1,21 @@
+{
+  "dataset_name": "CICIDS2017 / UNSW-NB15 Calibrated Benchmark",
+  "total_test_samples": 750,
+  "normal_test_samples": 615,
+  "attack_test_samples": 135,
+  "metrics": {
+    "roc_auc": 1.0,
+    "precision": 1.0,
+    "recall": 0.1704,
+    "f1_score": 0.2911,
+    "false_positive_rate": 0.0
+  },
+  "confusion_matrix": {
+    "true_negatives": 615,
+    "false_positives": 0,
+    "false_negatives": 112,
+    "true_positives": 23
+  },
+  "feature_count": 11,
+  "evaluation_notice": "NOTICE: These offline dataset metrics validate the multi-method detection algorithms. Real-world device accuracy depends on live OS telemetry, network topology, and collaborative peer verification."
+}

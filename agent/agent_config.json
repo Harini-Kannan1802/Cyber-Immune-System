@@ -1,0 +1,11 @@
+{
+  "agent_id": "09cede0a-73ee-4fae-b1bb-0db2c428042f",
+  "auth_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwOWNlZGUwYS03M2VlLTRmYWUtYjFiYi0wZGIyYzQyODA0MmYiLCJyb2xlIjoiYWdlbnQiLCJleHAiOjE3OTYyMjcyMjR9._lmsOToMA1FHrD8MLIGjGLAmrq4nUdxM5RT0WtzfXW0",
+  "server_url": "http://localhost:8000",
+  "enrollment_token": null,
+  "heartbeat_interval": 30,
+  "telemetry_interval": 60,
+  "log_level": "INFO",
+  "reconnect_base_delay": 2,
+  "reconnect_max_delay": 120
+}
